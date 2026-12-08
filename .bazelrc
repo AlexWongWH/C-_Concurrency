@@ -1,0 +1,10 @@
+# .bazelrc configuration file
+
+common --enable_bzlmod
+
+build --cxxopt=-std=c++23
+build --host_cxxopt=-std=c++23
+test --test_output=errors
+
+common --incompatible_autoload_externally=+@rules_python,+@rules_cc
+
